@@ -266,6 +266,7 @@ $(".brand").addEventListener("click", (e) => {
     }
   }
 });
+const headshot = $(".photo img").getAttribute("src");
 const actions = {
   dig,
   star: (el) => unlock("star", el, "A star for looking closely. No GitHub account required."),
@@ -289,8 +290,7 @@ const actions = {
   photo: (el) => {
     const flipped = el.classList.toggle("flip");
     el.setAttribute("aria-pressed", String(flipped));
-    el.querySelector("img").src =
-      "assets/images/" + (flipped ? "chris-boston.webp" : "profiles/headshot-2025.png");
+    el.querySelector("img").src = flipped ? $(".portrait img").getAttribute("src") : headshot;
     el.querySelector("span").textContent = flipped ? "Business casual" : "Boston, MA";
     unlock("photo", el, flipped ? "Same guy. Slightly more ink." : "Back to business.");
   },
