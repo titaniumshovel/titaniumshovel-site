@@ -1,484 +1,418 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Chris Mackle - Cybersecurity Solutions Engineer & Computer Science Professional. Explore my projects and journey in tech.">
-    <meta name="keywords" content="Chris Mackle, Cybersecurity, Solutions Engineer, Computer Science, Portfolio, Web Development">
-    <meta name="author" content="Chris Mackle">
-
-    <!-- Cache control for aggressive refresh -->
-    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
-    <meta http-equiv="Pragma" content="no-cache">
-    <meta http-equiv="Expires" content="0">
-
-    <title>Chris Mackle | TitaniumShovel</title>
-
-    <link rel="icon" type="image/png" href="assets/images/profiles/titaniumshovel.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@300;400;700&display=swap" rel="stylesheet">
-
-    <!-- Cache busting with timestamp -->
-    <link rel="stylesheet" href="assets/css/style.css?v=20250924-002">
-    <link rel="stylesheet" href="assets/css/animations.css?v=20250924-002">
-    <link rel="stylesheet" href="assets/css/responsive.css?v=20250924-002">
-</head>
-<body>
-    <div id="custom-cursor"></div>
-    <div id="cursor-trail"></div>
-
-    <nav class="nav-container" role="navigation" aria-label="Main navigation">
-        <div class="nav-brand">
-            <img src="assets/images/profiles/titaniumshovel.png" alt="TitaniumShovel Logo" class="nav-logo">
-            <span class="nav-text">Chris Mackle Professional Portfolio</span>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Chris Mackle — Applied AI Engineer | TitaniumShovel</title>
+    <meta
+      name="description"
+      content="I’m Chris Mackle, an applied AI engineer at TrendAI near Boston. Explore my work in AI agents, cybersecurity and one unsolved shipwreck."
+    />
+    <meta property="og:title" content="Chris Mackle | TitaniumShovel" />
+    <meta property="og:description" content="Applied AI, cybersecurity and a shipwreck off Cape Cod." />
+    <meta property="og:image" content="https://titaniumshovel.com/assets/images/chris-boston.webp" />
+    <meta property="og:url" content="https://titaniumshovel.com/" />
+    <meta name="theme-color" content="#fffaf0" />
+    <link rel="canonical" href="https://titaniumshovel.com/" />
+    <link rel="icon" href="assets/images/shovel.svg" />
+    <link rel="preload" href="assets/fonts/outfit-900.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="assets/css/portfolio.css" />
+    <script defer src="assets/js/portfolio.js"></script>
+  </head>
+  <body id="top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="sprite" aria-hidden="true">
+      <symbol id="upRight" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7" /></symbol>
+      <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7" /></symbol>
+      <symbol id="email" viewBox="0 0 24 24"><path d="M2 5h20v14H2zM2 6l10 7 10-7" /></symbol>
+      <symbol id="copy" viewBox="0 0 24 24"><path d="M9 9h12v12H9zM15 5V3H3v12h2" /></symbol>
+      <symbol id="pin" viewBox="0 0 24 24">
+        <path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
+      </symbol>
+      <symbol id="egg" viewBox="0 0 24 24">
+        <path d="M20 14a8 8 0 0 1-16 0C4 9 8 2 12 2s8 7 8 12ZM5 11l3 2 4-3 4 3 3-2" />
+      </symbol>
+      <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18" /></symbol>
+      <symbol id="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" /></symbol>
+      <symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18" /></symbol>
+      <symbol id="in" viewBox="0 0 24 24">
+        <path
+          stroke="none"
+          fill="currentColor"
+          fill-rule="evenodd"
+          d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2M4 9h3.3v11H4zM7.6 5.7a1.95 1.95 0 1 0-3.9 0 1.95 1.95 0 1 0 3.9 0M10 9v11h3.3v-6q0-2.2 2-2.2 1.6 0 1.6 2.2v6h3.3v-6.7c0-5.3-5-5.5-7-3V9Z"
+        />
+      </symbol>
+      <symbol id="gh" viewBox="0 0 24 24">
+        <path
+          stroke="none"
+          fill="currentColor"
+          d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.1.79-.25.79-.56v-2.16c-3.22.7-3.91-1.37-3.91-1.37-.53-1.34-1.29-1.69-1.29-1.69-1.06-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.04 1.78 2.72 1.27 3.39.97.1-.75.4-1.27.73-1.56-2.58-.29-5.29-1.29-5.29-5.74 0-1.27.45-2.3 1.2-3.11-.12-.3-.52-1.47.12-3.07 0 0 .97-.31 3.19 1.19a11 11 0 0 1 5.8 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.77.12 3.07.75.81 1.2 1.84 1.2 3.11 0 4.46-2.72 5.44-5.31 5.73.42.37.79 1.07.79 2.16v3.16c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"
+        />
+      </symbol>
+    </svg>
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#top"
+          ><img src="assets/images/shovel.svg" alt="" width="40" height="40" />TitaniumShovel</a
+        >
+        <nav id="nav" aria-label="Main">
+          <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a
+          ><a class="small-contact" href="#contact">Contact</a>
+        </nav>
+        <div class="controls">
+          <button class="hunt js" aria-label="Easter egg hunt" title="Easter egg hunt">
+            <svg class="icon" aria-hidden="true"><use href="#egg" /></svg><span id="count"></span>
+          </button>
+          <a class="btn contact" href="#contact"
+            >Get in touch <svg class="icon" aria-hidden="true"><use href="#upRight" /></svg
+          ></a>
+          <button
+            class="menu js"
+            aria-expanded="false"
+            aria-controls="nav"
+            aria-label="Toggle navigation"
+          >
+            <svg class="icon" aria-hidden="true"><use href="#menu" /></svg>
+          </button>
         </div>
-        <ul class="nav-links">
-            <li><a href="#about" class="nav-link">About</a></li>
-            <li><a href="#experience" class="nav-link">Experience</a></li>
-            <li><a href="#education" class="nav-link">Education</a></li>
-            <li><a href="#projects" class="nav-link">Projects</a></li>
-            <li><a href="#skills" class="nav-link">Skills</a></li>
-            <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-        <button class="nav-toggle" aria-label="Toggle navigation menu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-    </nav>
-
-    <main role="main">
-        <section id="hero" class="hero-section">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="hero-title">
-                        <span class="hero-name">Chris Mackle</span>
-                        <span class="hero-subtitle">Cybersecurity Solutions Engineer</span>
-                    </h1>
-                    <p class="hero-description">
-                        Digging deep into code, building solutions that matter.
-                        <br>Computer Science background meets creative problem-solving.
-                    </p>
-                    <div class="hero-actions">
-                        <a href="#projects" class="btn btn-primary">View My Work</a>
-                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-                    </div>
-                </div>
-                <div class="hero-visual">
-                    <div class="shovel-container">
-                        <img src="assets/images/profiles/titaniumshovel.png" alt="Titanium Shovel" class="hero-shovel">
-                        <div class="dig-particles"></div>
-                    </div>
-                </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="wrap hero" aria-labelledby="name">
+        <div class="intro">
+          <div class="hello">
+            <span class="sr">Hey, I’m</span>
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 170 49"
+              fill="none"
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="3.4"
+            >
+              <path
+                d="M12 6 4 34M33 4q-8 17-9 31M2 22l31-6M31 28c14-3 14-16 6-10-8 6-7 25 12 9M52 17c-6 19 2 20 12 0-3 15-13 38-19 29-4-6 14-14 24-20M75 32l-4 8M95 7l16-2M103 8l-8 25M87 35l17-3M121 4l-5 9M122 20l-3 14c7-17 17-23 12-2 11-19 16-17 14-8s-1 13 9 4"
+              />
+              <path stroke="#f97216" d="m153 12 3-8m3 13 8-7m-6 13 7-1" />
+            </svg>
+          </div>
+          <h1 id="name">Chris Mackle<span>.</span></h1>
+          <p class="role">
+            Applied AI Engineer at
+            <span
+              >TrendAI<svg viewBox="0 0 128 14" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M1 9Q68 -3 127 5L123 11Q71 6 4 14Z" fill="#ffba1a" /></svg
+            ></span>
+          </p>
+          <p class="lede">
+            I build AI agents and developer tools for cybersecurity teams. After hours, I’m trying to
+            identify a shipwreck off Cape Cod.
+          </p>
+          <div class="actions">
+            <a class="btn" href="#projects"
+              >View projects <svg class="icon" aria-hidden="true"><use href="#down" /></svg
+            ></a>
+            <div class="social">
+              <a aria-label="GitHub" title="GitHub" href="https://github.com/titaniumshovel"
+                ><svg class="icon" aria-hidden="true"><use href="#gh" /></svg></a
+              ><a aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/mackle/"
+                ><svg class="icon" aria-hidden="true"><use href="#in" /></svg></a
+              ><a aria-label="Email Chris" title="Email Chris" href="mailto:titaniumshovel@gmail.com"
+                ><svg class="icon" aria-hidden="true"><use href="#email" /></svg
+              ></a>
             </div>
-            <div class="scroll-indicator">
-                <span>Scroll to dig deeper</span>
-                <div class="scroll-arrow"></div>
-            </div>
-        </section>
-
-        <section id="about" class="about-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">About Me</h2>
-                    <div class="section-subtitle">From developer to security advocate</div>
-                </div>
-                <div class="about-content">
-                    <div class="about-text">
-                        <div class="professional-bio">
-                            <div class="bio-header">
-                                <div class="bio-image">
-                                    <img src="assets/images/profiles/headshot-2025.png" alt="Christopher Mackle Professional Headshot" class="headshot">
-                                </div>
-                                <div class="bio-title">
-                                    <h3>Senior Cybersecurity Solutions Engineer</h3>
-                                    <p class="company">Trend Micro</p>
-                                    <div class="resume-download">
-                                        <a href="assets/documents/Christopher Mackle - Resume (2025).pdf" target="_blank" class="btn btn-resume">
-                                            📄 Download Resume
-                                        </a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="bio-content">
-                                <p>As a Senior Cybersecurity Solutions Engineer at Trend Micro, I specialize in driving security strategies for enterprise customers across the East Region. I thrive on building trusted relationships with clients and partners, tailoring solutions to meet their unique operational and security needs.</p>
-
-                                <p>My role involves leading thought leadership initiatives, such as webinars and panel discussions, while enabling the field with impactful resources like demos, videos, and training. I focus on customer success and driving ROI by cultivating long-term relationships.</p>
-
-                                <p>Previously, I worked at Black Duck, where I leveraged my expertise in pre-sales engagements and customer onboarding for security software, including SAST, SCA, and DAST solutions. I successfully deployed systems on AWS and integrated third-party tools, streamlining security remediation and CI/CD platform integration.</p>
-
-                                <p>Throughout my career, I have collaborated with various teams, from DevOps to product management, ensuring technical excellence across projects. I am passionate about cybersecurity, cloud technologies, and empowering organizations with the right tools and knowledge to enhance their security posture.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="about-visual">
-                        <div class="about-card">
-                            <h4>🛡️ Cybersecurity Expertise</h4>
-                            <p>Enterprise security strategies, SAST/SCA/DAST solutions, and cloud security implementations.</p>
-                        </div>
-                        <div class="about-card">
-                            <h4>🚀 Solutions Engineering</h4>
-                            <p>Pre-sales technical leadership, customer onboarding, and driving ROI through trusted relationships.</p>
-                        </div>
-                        <div class="about-card">
-                            <h4>🎯 Thought Leadership</h4>
-                            <p>Webinars, panel discussions, field enablement, and technical training initiatives.</p>
-                        </div>
-                        <div class="about-card">
-                            <h4>☁️ Cloud & DevOps</h4>
-                            <p>AWS deployments, Docker/Kubernetes, CI/CD integration, and infrastructure automation.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experience" class="experience-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Professional Experience</h2>
-                    <div class="section-subtitle">Career journey in cybersecurity and technology</div>
-                </div>
-
-                <div class="experience-timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="job-header">
-                                <h3 class="job-title">Senior Cybersecurity Solutions Engineer</h3>
-                                <div class="company-info">
-                                    <span class="company">Trend Micro</span>
-                                    <span class="duration">Mar 2025 - Present</span>
-                                    <span class="location">Greater Boston · Remote</span>
-                                </div>
-                            </div>
-                            <div class="job-description">
-                                <ul>
-                                    <li>Serve as the technical point of contact for East Region Enterprise customers and prospects</li>
-                                    <li>Develop deep understanding of customers' goals to address operational and security requirements</li>
-                                    <li>Build trusted relationships with strategic Partners and represent Trend Micro at industry events</li>
-                                    <li>Lead thought leadership through business solutions, panels, and webinars</li>
-                                    <li>Drive field enablement through creation of demos, videos, and training collateral</li>
-                                </ul>
-                                <div class="job-skills">
-                                    <span class="skill-tag">Pre-sales</span>
-                                    <span class="skill-tag">Solution Architecture</span>
-                                    <span class="skill-tag">Cybersecurity</span>
-                                    <span class="skill-tag">Cloud Security</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="job-header">
-                                <h3 class="job-title">Staff Applications Engineer</h3>
-                                <div class="company-info">
-                                    <span class="company">Black Duck (Synopsys)</span>
-                                    <span class="duration">Mar 2022 - Mar 2025</span>
-                                    <span class="location">Burlington, MA · Hybrid</span>
-                                </div>
-                            </div>
-                            <div class="job-description">
-                                <ul>
-                                    <li>Assisted sales team in pre-sales engagements and onboarded customers with SAST, SCA, and DAST software</li>
-                                    <li>Deployed software and PostgreSQL databases on AWS using Docker and Kubernetes</li>
-                                    <li>Created custom Python scripts for third-party integrations (Okta, Ping Identity)</li>
-                                    <li>Led technical enablement seminars on security remediation and CI/CD platform integration</li>
-                                </ul>
-                                <div class="job-skills">
-                                    <span class="skill-tag">Azure DevOps</span>
-                                    <span class="skill-tag">Kubernetes</span>
-                                    <span class="skill-tag">PostgreSQL</span>
-                                    <span class="skill-tag">Docker</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="job-header">
-                                <h3 class="job-title">Senior Applications Engineer</h3>
-                                <div class="company-info">
-                                    <span class="company">Black Duck (Synopsys)</span>
-                                    <span class="duration">Dec 2019 - Mar 2022</span>
-                                    <span class="location">Burlington, MA</span>
-                                </div>
-                            </div>
-                            <div class="job-description">
-                                <ul>
-                                    <li>Built strong customer relationships leading to greater ROI for clients</li>
-                                    <li>Designed internal processes in Confluence for new employee enablement using KCS methodology</li>
-                                    <li>Achieved seamless onboarding and improved efficiency through accessible solutions</li>
-                                </ul>
-                                <div class="job-skills">
-                                    <span class="skill-tag">Jenkins</span>
-                                    <span class="skill-tag">GitLab</span>
-                                    <span class="skill-tag">AWS</span>
-                                    <span class="skill-tag">Flask</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="job-header">
-                                <h3 class="job-title">Implementation Engineer</h3>
-                                <div class="company-info">
-                                    <span class="company">Crunchtime</span>
-                                    <span class="duration">Nov 2017 - Dec 2019</span>
-                                    <span class="location">Boston, MA</span>
-                                </div>
-                            </div>
-                            <div class="job-description">
-                                <ul>
-                                    <li>Implemented ConneX cloud-based integration tool connecting restaurant POS systems</li>
-                                    <li>Managed MySQL Database ensuring accurate data analysis and system equilibrium</li>
-                                    <li>Led daily scrum meetings with Engineering, Product, and Management teams</li>
-                                </ul>
-                                <div class="job-skills">
-                                    <span class="skill-tag">Python</span>
-                                    <span class="skill-tag">MySQL</span>
-                                    <span class="skill-tag">Integration Engineering</span>
-                                    <span class="skill-tag">Agile</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <div class="job-header">
-                                <h3 class="job-title">Software Engineer</h3>
-                                <div class="company-info">
-                                    <span class="company">Ingenico</span>
-                                    <span class="duration">Jul 2015 - Nov 2017</span>
-                                    <span class="location">Boston, MA</span>
-                                </div>
-                            </div>
-                            <div class="job-description">
-                                <ul>
-                                    <li>Provided support for legacy solutions in Visual Studio using C# and .NET</li>
-                                    <li>Implemented unit testing with MSTest for early bug detection and code reliability</li>
-                                    <li>Collaborated with DevOps team on automated deployment using Octopus, Chef, Jenkins</li>
-                                </ul>
-                                <div class="job-skills">
-                                    <span class="skill-tag">C#</span>
-                                    <span class="skill-tag">.NET</span>
-                                    <span class="skill-tag">DevOps</span>
-                                    <span class="skill-tag">Jenkins</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="education" class="education-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Education</h2>
-                    <div class="section-subtitle">Academic foundation and achievements</div>
-                </div>
-
-                <div class="education-content">
-                    <div class="education-item">
-                        <div class="education-header">
-                            <h3 class="degree-title">Bachelor of Science in Computer Science</h3>
-                            <div class="education-info">
-                                <span class="institution">Wentworth Institute of Technology</span>
-                                <span class="graduation">2014</span>
-                                <span class="location">Boston, MA</span>
-                            </div>
-                        </div>
-                        <div class="education-details">
-                            <div class="achievements">
-                                <div class="achievement-item">
-                                    <span class="achievement-icon">🎓</span>
-                                    <span>Graduated with Honors</span>
-                                </div>
-                                <div class="achievement-item">
-                                    <span class="achievement-icon">🏆</span>
-                                    <span>Awarded scholarship all 4 years for academic excellence</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="projects-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Projects</h2>
-                    <div class="section-subtitle">What I've been digging into</div>
-                </div>
-
-                <div class="project-filters">
-                    <button class="filter-btn active" data-filter="all">All Projects</button>
-                    <button class="filter-btn" data-filter="tools">Tools & Utilities</button>
-                    <button class="filter-btn" data-filter="ai">AI/ML</button>
-                    <button class="filter-btn" data-filter="legal">Legal</button>
-                    <button class="filter-btn" data-filter="security">Security</button>
-                </div>
-
-                <div class="projects-grid">
-                    <!-- Projects will be dynamically loaded here -->
-                </div>
-
-                <div class="private-projects-section">
-                    <div class="section-header">
-                        <h3 class="private-section-title">Private Repositories</h3>
-                        <p class="private-section-subtitle">Exclusive projects available to collaborators</p>
-                    </div>
-                    <div class="private-projects-grid">
-                        <!-- Private projects will be dynamically loaded here -->
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="skills-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Skills Garden</h2>
-                    <div class="section-subtitle">Technologies I've cultivated</div>
-                </div>
-
-                <div class="skills-garden">
-                    <div class="skill-plot">
-                        <h4>🛡️ Core Expertise</h4>
-                        <div class="skill-items">
-                            <div class="skill-item">Cybersecurity</div>
-                            <div class="skill-item">Python</div>
-                            <div class="skill-item">Project Implementation</div>
-                            <div class="skill-item">SQL</div>
-                            <div class="skill-item">Microsoft Azure</div>
-                        </div>
-                    </div>
-
-                    <div class="skill-plot">
-                        <h4>☁️ Cloud & Infrastructure</h4>
-                        <div class="skill-items">
-                            <div class="skill-item">AWS</div>
-                            <div class="skill-item">Docker</div>
-                            <div class="skill-item">Kubernetes</div>
-                            <div class="skill-item">PostgreSQL</div>
-                            <div class="skill-item">Azure DevOps</div>
-                        </div>
-                    </div>
-
-                    <div class="skill-plot">
-                        <h4>🚀 Professional Skills</h4>
-                        <div class="skill-items">
-                            <div class="skill-item">Pre-sales</div>
-                            <div class="skill-item">Solution Architecture</div>
-                            <div class="skill-item">Sales Engineering</div>
-                            <div class="skill-item">Customer Success</div>
-                            <div class="skill-item">Thought Leadership</div>
-                        </div>
-                    </div>
-
-                    <div class="skill-plot">
-                        <h4>🔧 Technical Tools</h4>
-                        <div class="skill-items">
-                            <div class="skill-item">Jenkins</div>
-                            <div class="skill-item">GitLab</div>
-                            <div class="skill-item">CI/CD</div>
-                            <div class="skill-item">SAST/SCA/DAST</div>
-                            <div class="skill-item">Identity & Access Mgmt</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="contact-section">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title">Get In Touch</h2>
-                    <div class="section-subtitle">Let's dig into something amazing together</div>
-                </div>
-
-                <div class="contact-content">
-                    <div class="contact-info">
-                        <h3>Ready to collaborate?</h3>
-                        <p>Whether you have a project in mind, want to discuss opportunities, or just want to connect with a fellow developer, I'd love to hear from you.</p>
-
-                        <div class="contact-methods">
-                            <a href="mailto:titaniumshovel@gmail.com" class="contact-method">
-                                <span class="contact-icon">📧</span>
-                                <span>titaniumshovel@gmail.com</span>
-                            </a>
-                            <a href="https://www.linkedin.com/in/mackle/" class="contact-method">
-                                <span class="contact-icon">💼</span>
-                                <span>LinkedIn</span>
-                            </a>
-                            <a href="https://github.com/titaniumshovel" class="contact-method">
-                                <span class="contact-icon">⚡</span>
-                                <span>GitHub</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <form class="contact-form">
-                        <div class="form-group">
-                            <label for="name">Name</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="subject">Subject</label>
-                            <input type="text" id="subject" name="subject" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </section>
+          </div>
+        </div>
+        <div class="portrait">
+          <img
+            src="assets/images/chris-boston.webp"
+            fetchpriority="high"
+            alt="Illustrated Chris with his laptop and titanium shovel by Boston Harbor"
+            width="1254"
+            height="1254"
+          />
+          <button
+            class="spot js dig"
+            data-egg="dig"
+            aria-label="Dig with the shovel"
+            title="Dig with the shovel"
+          ></button>
+          <button
+            class="spot js star"
+            data-egg="star"
+            aria-label="Tap the laptop sticker"
+            title="Tap the laptop sticker"
+          ></button>
+          <button
+            class="spot js boat"
+            data-egg="boat"
+            aria-label="Board the sailboat"
+            title="Board the sailboat"
+          ></button>
+          <button
+            class="spot js gulls"
+            data-egg="gulls"
+            aria-label="Call the gulls"
+            title="Call the gulls"
+          ></button>
+          <button
+            class="spot js spark"
+            aria-pressed="false"
+            data-egg="spark"
+            aria-label="Touch the sparkles"
+            title="Touch the sparkles"
+          ></button>
+        </div>
+      </section>
+      <section class="band" id="projects">
+        <div class="wrap section">
+          <div class="row">
+            <h2>
+              Featured projects<svg class="rays" aria-hidden="true" viewBox="0 0 40 40">
+                <path
+                  d="m2 21 5-18m5 23 18-19m-12 27 19-5"
+                  stroke="#ff7417"
+                  fill="none"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </h2>
+            <a class="text-link" href="https://github.com/titaniumshovel?tab=repositories"
+              >All on GitHub <svg class="icon" aria-hidden="true"><use href="#upRight" /></svg
+            ></a>
+          </div>
+          <div class="cards">
+            <a class="card" href="https://titaniumshovel.github.io/project-salvage/"
+              ><div class="art"></div>
+              <div class="content">
+                <h3>
+                  Project Salvage <svg class="icon" aria-hidden="true"><use href="#upRight" /></svg>
+                </h3>
+                <p>
+                  A steel trawler lies off the coast of Massachusetts. I’m comparing dive footage, sonar
+                  and vessel records to put a name to the wreck.
+                </p>
+              </div></a
+            >
+            <a class="card" href="https://github.com/titaniumshovel/obsidian-scribe"
+              ><div class="art"></div>
+              <div class="content">
+                <h3>
+                  Obsidian Scribe <svg class="icon" aria-hidden="true"><use href="#upRight" /></svg>
+                </h3>
+                <p>
+                  A Python tool that turns long recordings into readable Obsidian notes, complete with
+                  speaker labels and Markdown formatting.
+                </p>
+              </div></a
+            >
+            <a class="card" href="https://github.com/titaniumshovel/LegalEyes"
+              ><div class="art"></div>
+              <div class="content">
+                <h3>
+                  LegalEyes <svg class="icon" aria-hidden="true"><use href="#upRight" /></svg>
+                </h3>
+                <p>
+                  A browser extension that uses Gemini to summarize the fine print and flag clauses worth
+                  a closer look in web pages and PDFs.
+                </p>
+              </div></a
+            >
+          </div>
+          <details class="more">
+            <summary>
+              More projects <svg class="icon" aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <a href="https://github.com/titaniumshovel/media-transcriber"
+              ><strong>Media Transcriber</strong
+              ><span>Split long recordings at pauses and transcribe them in batches.</span
+              ><svg class="icon" aria-hidden="true"><use href="#upRight" /></svg
+            ></a>
+            <a href="https://github.com/titaniumshovel/V1CreditBreakdown"
+              ><strong>Vision One Credit Analyzer</strong
+              ><span>See which activities use credits in Trend Vision One.</span
+              ><svg class="icon" aria-hidden="true"><use href="#upRight" /></svg
+            ></a>
+            <a href="https://github.com/titaniumshovel/MarkdownToPDF"
+              ><strong>Markdown to PDF</strong
+              ><span>Preview a Markdown document and export a polished PDF.</span
+              ><svg class="icon" aria-hidden="true"><use href="#upRight" /></svg
+            ></a>
+            <a href="https://github.com/titaniumshovel/whisper-obsidian-plugin"
+              ><strong>Whisper for Obsidian</strong
+              ><span>My fork of the speech-to-text plugin for Obsidian.</span
+              ><svg class="icon" aria-hidden="true"><use href="#upRight" /></svg
+            ></a>
+          </details>
+        </div>
+      </section>
+      <section id="experience" class="wrap section split">
+        <div>
+          <h2>Experience</h2>
+          <a
+            class="text-link resume"
+            href="assets/documents/Christopher-Mackle-Resume-2026.pdf"
+            download="Christopher-Mackle-Resume-2026.pdf"
+          >
+            Download résumé (PDF) <svg class="icon" aria-hidden="true"><use href="#down" /></svg>
+          </a>
+        </div>
+        <div class="timeline">
+          <details open>
+            <summary>
+              <small>Apr 2026 – Present</small>
+              <h3>Applied AI Engineer</h3>
+              <span>TrendAI</span><svg class="icon" aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <p>
+              I’m building Shipwright, a platform that coordinates AI agents as they write and test code.
+              I also built SalesIQ, an assistant that helps sales teams ask questions about customer
+              adoption, revenue and risk.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <small>Dec 2025 – Present</small>
+              <h3>Founding member, AI Acceleration Task Force</h3>
+              <span>TrendAI</span><svg class="icon" aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <p>
+              As part of a four-person team, I designed POC Kitchen to help sales engineers build
+              proof-of-concept decks. It recommends slides based on the customer and audience. I also
+              taught teams how to use AI coding tools in their daily work.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <small>Apr 2025 – Apr 2026</small>
+              <h3>Senior Cybersecurity Solutions Engineer</h3>
+              <span>Trend Micro</span><svg class="icon" aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <p>
+              I worked with enterprise security teams across the Eastern US, designed demos around their
+              environments and led webinars, panels and technical training.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <small>Nov 2019 – Apr 2025</small>
+              <h3>Staff Applications Engineer</h3>
+              <span>Black Duck Software (formerly Synopsys)</span
+              ><svg class="icon" aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <p>
+              I helped developers bring application security testing into their build pipelines, deployed
+              software on AWS and wrote Python integrations for identity providers.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <small>Nov 2017 – Nov 2019</small>
+              <h3>Implementation Engineer</h3>
+              <span>CrunchTime Information Systems</span
+              ><svg class="icon" aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <p>
+              I connected restaurant point-of-sale systems to cloud software and worked with the MySQL
+              databases behind those integrations.
+            </p>
+          </details>
+          <details>
+            <summary>
+              <small>May 2014 – Nov 2017</small>
+              <h3>Software Engineer</h3>
+              <span>Ingenico Mobile Solutions</span
+              ><svg class="icon" aria-hidden="true"><use href="#plus" /></svg>
+            </summary>
+            <p>
+              I maintained C# and .NET applications, wrote unit tests and worked with DevOps engineers to
+              automate deployments.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="about" class="band">
+        <div class="wrap section split">
+          <div>
+            <h2>About me</h2>
+            <button class="photo" aria-pressed="false" data-egg="photo" aria-label="Flip the photo">
+              <img
+                loading="lazy"
+                width="657"
+                height="597"
+                alt="Chris Mackle"
+                src="assets/images/profiles/headshot-2025.png"
+              /><span>Boston, MA</span>
+            </button>
+          </div>
+          <div class="story">
+            <p>
+              I’m Chris, a software engineer based just outside Boston. I started out writing code for
+              payment systems. Then I spent years sitting down with the people who had to run the
+              software.
+            </p>
+            <p>
+              That changed how I build things. When an AI agent suggests a fix, I want the engineer on the
+              other end to see what it tried, what it checked and where it got stuck.
+            </p>
+            <p>
+              Outside work, the question keeping me busy is simpler. What was the name painted on the
+              stern of a sunken fishing boat? I’m documenting the search on
+              <a href="https://www.youtube.com/@ProjectSalvage">Project Salvage</a>.
+            </p>
+            <p id="skills">
+              <strong>Tools I work with</strong><br />Python, Temporal, AWS, Docker, Kubernetes,
+              PostgreSQL and TensorRT.
+            </p>
+            <p id="education">
+              <strong>Wentworth Institute of Technology</strong><br />BS in Computer Science, with honors
+              · 2014
+            </p>
+          </div>
+        </div>
+      </section>
     </main>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <img src="assets/images/profiles/titaniumshovel.png" alt="TitaniumShovel Logo" class="footer-logo">
-                    <span>TitaniumShovel.com</span>
-                </div>
-                <div class="footer-links">
-                    <a href="#about">About</a>
-                    <a href="#experience">Experience</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#contact">Contact</a>
-                </div>
-                <div class="footer-copyright">
-                    <p>&copy; 2025 Chris Mackle. Built with passion and caffeine.</p>
-                </div>
-            </div>
+    <footer id="contact">
+      <div class="wrap section">
+        <h2>Get in touch<span>.</span></h2>
+        <p>Have a project in mind, a speaking invitation or a lead on the wreck?</p>
+        <div class="email">
+          <a href="mailto:titaniumshovel@gmail.com">titaniumshovel@gmail.com</a
+          ><button class="copy js" aria-label="Copy email address" title="Copy email address">
+            <svg class="icon" aria-hidden="true"><use href="#copy" /></svg>
+          </button>
         </div>
+        <div class="bottom">
+          <span>© <span id="year">2026</span> Chris Mackle</span>
+          <button class="clock js" data-egg="time">
+            <svg class="icon" aria-hidden="true"><use href="#pin" /></svg> Boston <time></time>
+          </button>
+          <div class="social">
+            <a aria-label="GitHub" title="GitHub" href="https://github.com/titaniumshovel"
+              ><svg class="icon" aria-hidden="true"><use href="#gh" /></svg></a
+            ><a aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/mackle/"
+              ><svg class="icon" aria-hidden="true"><use href="#in" /></svg></a
+            ><a aria-label="Email Chris" title="Email Chris" href="mailto:titaniumshovel@gmail.com"
+              ><svg class="icon" aria-hidden="true"><use href="#email" /></svg
+            ></a>
+          </div>
+          <a href="#top" aria-label="Back to top"
+            ><svg class="icon" aria-hidden="true"><use href="#up" /></svg
+          ></a>
+        </div>
+      </div>
     </footer>
-
-    <!-- Cache busting for JavaScript files -->
-    <script src="assets/js/main.js?v=20250924-002"></script>
-    <script src="assets/js/animations.js?v=20250924-002"></script>
-    <script src="assets/js/projects.js?v=20250924-002"></script>
-</body>
+    <dialog aria-labelledby="dialogTitle">
+      <button class="close" aria-label="Close">
+        <svg class="icon" aria-hidden="true"><use href="#x" /></svg>
+      </button>
+      <h2 id="dialogTitle"></h2>
+      <div id="inside"></div>
+    </dialog>
+    <div role="status" id="toast"></div>
+  </body>
 </html>
