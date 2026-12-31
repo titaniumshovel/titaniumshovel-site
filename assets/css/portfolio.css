@@ -409,6 +409,76 @@ footer h2 span {
   font-weight: 700;
   min-height: 44px;
 }
+#shipwright {
+  display: grid;
+  grid-template-columns: 30% 1fr;
+  gap: 5%;
+  align-items: start;
+  background: var(--ink);
+  color: #fff;
+  border-radius: 18px;
+  padding: clamp(24px, 2.6vw, 38px);
+  margin-bottom: clamp(24px, 2.25vw, 36px);
+}
+.ship-title {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 1.6vw, 24px);
+}
+.ship-title svg {
+  width: clamp(66px, 6vw, 96px);
+  flex: none;
+  color: var(--ink);
+}
+.ship-title h3 {
+  font-size: clamp(28px, 2.55vw, 38px);
+}
+.ship-title p {
+  font-size: 17px;
+  color: #b9dbfc;
+  margin-top: 5px;
+}
+.ship-copy {
+  max-width: 66ch;
+}
+.ship-copy summary {
+  width: fit-content;
+  color: var(--gold);
+  font-weight: 700;
+  padding-block: 9px;
+  margin-top: 6px;
+}
+.ship-copy summary:hover .icon {
+  color: inherit;
+}
+.ship-copy details p {
+  font-size: 17px;
+  color: #e0edff;
+  margin-top: 6px;
+}
+.ship-link {
+  text-decoration: underline;
+  text-decoration-color: var(--orange);
+  text-underline-offset: 3px;
+  text-decoration-thickness: 2px;
+}
+@media (max-width: 900px) {
+  #shipwright {
+    display: block;
+  }
+  .ship-title {
+    margin-bottom: 16px;
+  }
+}
+@media (max-width: 500px) {
+  #shipwright {
+    padding: 20px;
+  }
+  .ship-copy,
+  .ship-copy details p {
+    font-size: 16px;
+  }
+}
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
