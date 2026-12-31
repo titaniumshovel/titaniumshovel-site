@@ -63,7 +63,6 @@ function clock() {
 }
 clock();
 setInterval(clock, 30000);
-$(".print").onclick = () => window.print();
 let collapsed = [];
 window.addEventListener("beforeprint", () => {
   collapsed = all(".timeline details:not([open])");
